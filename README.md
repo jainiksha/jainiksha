@@ -96,12 +96,9 @@ AI & Data Science Student • Open Source Contributor • AI/ML Enthusiast
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=jainiksha&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" alt="GitHub Trophies"/>
-
-</div>
-
+<p align="center">
+<img src="https://trophy.ryglcloud.net/?username=jainiksha&theme=tokyonight&column=7" width="100%" alt="GitHub Trophies"/>
+</p>
 ---
 
 <h3 align="center">⭐ Thanks for visiting my profile!</h3>
