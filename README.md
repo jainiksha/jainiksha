@@ -94,11 +94,11 @@ AI & Data Science Student • Open Source Contributor • AI/ML Enthusiast
 
 ---
 
-## 📈 Contribution Activity
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jainiksha&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=jainiksha&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Jainiksha's GitHub Trophies"/>
 
 </div>
 
