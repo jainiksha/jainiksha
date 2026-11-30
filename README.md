@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=12,20,24&text=𝓙𝓪𝓲𝓷𝓲𝓴𝓼𝓱𝓪%20𝓟𝓪𝓽𝓮𝓵&fontColor=ffffff&fontSize=60&animation=fadeIn&fontAlignY=38"/>
+![Header](https://capsule-render.vercel.app/api?type=waving&height=250&color=0:00C9FF,100:92FE9D&text=Jainiksha%20Patel&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn)
 
 <h1 align="center">Hi 👋, I'm Jainiksha Patel</h1>
 
@@ -7,51 +7,39 @@ AI & Data Science Student • Open Source Contributor • AI/ML Enthusiast
 </h3>
 
 <p align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+%26+Machine+Learning+Enthusiast;Building+Real+World+AI+Projects;Open+Source+Contributor;Always+Learning+New+Things+🚀" />
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+%26+Machine+Learning+Enthusiast;Building+Real+World+AI+Projects;Open+Source+Contributor;Always+Learning+New+Things+🚀" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=jainiksha&label=Profile%20Views&style=for-the-badge&color=0e75b6"/>
-
-<img src="https://img.shields.io/github/followers/jainiksha?style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/stars/jainiksha?style=for-the-badge"/>
-
+<img src="https://komarev.com/ghpvc/?username=jainiksha&label=Profile%20Views&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/jainiksha?style=for-the-badge" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/jainiksha?style=for-the-badge" alt="Stars"/>
 </p>
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
 <p align="center">
-
 <a href="https://www.linkedin.com/in/jainiksha-patel-78706331b">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
-
 <a href="mailto:jainiksha.patel2007@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <a href="https://github.com/jainiksha">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
-
 <a href="https://youtube.com/@jainikshapatel6024">
 <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube"/>
 </a>
-
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 💻 Tech Stack
 
 <p align="left">
-
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -82,46 +70,44 @@ AI & Data Science Student • Open Source Contributor • AI/ML Enthusiast
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=jainiksha&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jainiksha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 
-<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=jainiksha&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainiksha&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 
 </div>
-<br>
+
+<br/>
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=jainiksha&theme=tokyonight&hide_border=true"/>
+<img width="98%" src="https://streak-stats.demolab.com?user=jainiksha&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-# 📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jainiksha&theme=tokyo-night&hide_border=true"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jainiksha&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 
 </div>
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+<h3 align="center">⭐ Thanks for visiting my profile!</h3>
 
-*"Building AI-powered solutions, contributing to Open Source, and learning every day."*
+<p align="center">
+<i>"Building AI-powered solutions, contributing to Open Source, and learning every day."</i>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=12,20,24"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00C9FF,100:92FE9D"/>
